@@ -18,13 +18,18 @@
             border-radius: 10px;
             max-width: 500px;
             margin: auto;
+            width: 100%;
+            box-sizing: border-box;
         }
 
         input {
-            width: 100%;
-            box-sizing: border-box;
-            padding: 12px;
-            margin: 8px 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
         }
 
         button {
@@ -45,6 +50,38 @@
             background: red;
             margin-top: 8px;
         }
+        @media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+    }
+            .customer {
+    background: #f1f5f9;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+button {
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button:active {
+    transform: scale(0.98);
+}
     </style>
 </head>
 
